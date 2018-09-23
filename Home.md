@@ -37,9 +37,12 @@
         Q: Game moves normally when I hold E or F. Am I hacking?
         A: This is so interactions with things such as opening a menu or picking up Items work in real time.
  
-        Q: Black! These two black boxes popped up when I clicked the .bat file! Am I being hacked?
-        A: TLDR yes.The boxes are console applications so you will always have then when you are running the program. To 
-           stop execution close the boxes. 
+        Q: Black! These two boxes popped up when I clicked the .bat file! Am I being hacked?
+        A: The boxes are console applications so you will always have then when you are running the program. To 
+           stop execution close the boxes.
+ 
+        Q: I closed the boxes and now everything is slow forever?
+        A: Open your console with ` and write:  set WorldInfo TimeDilation 1.00
 # Thanks
 Thanks to the people who helped me out with the mod when I was totally lost.
 * C0dycode: Understanding of command injector.

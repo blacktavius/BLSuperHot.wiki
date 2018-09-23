@@ -1,6 +1,8 @@
-
+[Trailer](https://discord.gg/QZfz7ze)
 # Installation
-Below you can find instructions on installation for Borderlands 2. The same can be done for Borderlands TPS. 
+* Below you can find instructions on installation for Borderlands 2. The same can be done for Borderlands TPS. 
+* If you have questions they can be asked in the SuperHot Channel Here. https://discord.gg/QZfz7ze
+* If you are confused and need a vid on it then here
 ## Prerequisites
 ###  Hex Edit Borderlands 
      1. https://www.youtube.com/watch?v=1VGrfLGl83w&t=35s
@@ -22,8 +24,14 @@ Below you can find instructions on installation for Borderlands 2. The same can 
       1. In OneShot Mode lighting Varkids on fire is not possible due to their low health. 
          Blooding also is invincible in OneShot mode. To fix these turn the game back on to normal scaling.
 # FAQ 
-      1. Game won't change scaling when I run a different version.
-      2.  
-      3. Black! These two black boxes popped up when I clicked the .bat file! Am I bieng hacked?
+        Q: Game won't change scaling when I run one shot in game. Why do?
+        A: Scaling changes have to be done on the title screen. 
+
+        Q: Game moves normally when I hold E or F. Am I hacking?
+        A: This is so interactions with things such as opening a menu or picking up Items work in real time.
+ 
+        Q: Black! These two black boxes popped up when I clicked the .bat file! Am I being hacked?
+        A: TLDR yes.The boxes are console applications so you will always have then when you are running the program. To 
+           stop execution close the boxes. 
 
  

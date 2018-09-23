@@ -1,4 +1,6 @@
 ### [Trailer](https://discord.gg/QZfz7ze)
+# Mod Description
+ This mod aims to make borderlands play like SuperHot. The mod is meant to be played with a keyboard and mouse because it takes keyboard input to slow/speed up time, so controllers wont work. The V1.0 also assumes you have not remapped movement, shooting, grenade or interact keys. The Zip contains two versions. The first is Oneshot which increases enemy damage and lowers their health so you die in one or two shots (depending on healthgate) and enemies die in one. The Second mode leaves all scaling the same in the game and just adds the Super Hot mechanics.   
 # Installation
 * Below you can find instructions on installation for Borderlands 2. The same can be done for Borderlands TPS. 
 * If you have questions they can be asked in the SuperHot Channel Here. https://discord.gg/QZfz7ze
@@ -23,6 +25,7 @@
 #     Bugs
       1. In OneShot Mode lighting Varkids on fire is not possible due to their low health. 
          Blooding also is invincible in OneShot mode. To fix these turn the game back on to normal scaling.
+      2. Bug with Scoping where scope is held up to face but does not scope in. Happens rarely, dunno man. 
 # FAQ 
         Q: Game won't change scaling when I run one shot in game. Why do?
         A: Scaling changes have to be done on the title screen. 

@@ -20,8 +20,9 @@
       2. Open CommandInjector.zip and locate CommandInjector.dll
       3. place CommandInjector.dll in C:\Steam\steamapps\common\Borderlands 2\Binaries\Win32\Plugins
 ##   Downloading Mod
-      1. Download the Zip and extract the files.
-      2. Run one of the .bat files for the desired game mode.
+      1. https://github.com/blacktavius/BLSuperHot/blob/master/SuperHot.zip
+      2. Download the Zip and extract the files.
+      3. Run one of the .bat files for the desired game mode.
 #     Bugs
       1. In OneShot Mode lighting Varkids on fire is not possible due to their low health. 
          Blooding also is invincible in OneShot mode. To fix these turn the game back on to normal scaling.

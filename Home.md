@@ -18,3 +18,8 @@ Below you can find instructions on installation for Borderlands 2. The same can 
 ##   Downloading Mod
       1. Download the Zip and extract the files.
       2. Run one of the .bat files for the desired game mode.
+#     Bugs
+      1. In OneShot Mode lighting Varkids on fire is not possible due to their low health. Blooding also is invincible in OneShot mode. To fix this turn the game back on to normal scaling.
+# FAQ 
+      1.
+ 

@@ -42,10 +42,10 @@
            stop execution close the boxes. 
 # Thanks
 Thanks to the people who helped me out with the mod when I was totally lost.
-        C0dycode: Understanding of command injector.
-        Mopioid: BLIO and Borderlands objects.
-        FromDarkHell: Projectiles.
-        ScaredKid: Scaling.
+        * C0dycode: Understanding of command injector.
+        * Mopioid: BLIO and Borderlands objects.
+        * FromDarkHell: Projectiles.
+        * ScaredKid: Scaling.
 
 
  

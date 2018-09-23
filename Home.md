@@ -27,6 +27,10 @@
          Blooding also is invincible in OneShot mode. To fix these turn the game back on to normal scaling.
       2. Bug with Scoping where scope is held up to face but does not scope in. Happens rarely, dunno man. 
 # FAQ 
+        Q: Boot order?
+        A: For normal Scaling it doesn't matter. For OneShot mode the game must be started and on title screen before the 
+           mod is run. 
+
         Q: Game won't change scaling when I run one shot in game. Why do?
         A: Scaling changes have to be done on the title screen. 
 
@@ -36,5 +40,12 @@
         Q: Black! These two black boxes popped up when I clicked the .bat file! Am I being hacked?
         A: TLDR yes.The boxes are console applications so you will always have then when you are running the program. To 
            stop execution close the boxes. 
+# Thanks
+Thanks to the people who helped me out with the mod when I was totally lost.
+        C0dycode: Understanding of command injector.
+        Mopioid: BLIO and Borderlands objects.
+        FromDarkHell: Projectiles.
+        ScaredKid: Scaling.
+
 
  

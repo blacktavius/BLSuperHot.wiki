@@ -1,4 +1,4 @@
-[Trailer](https://discord.gg/QZfz7ze)
+### [Trailer](https://discord.gg/QZfz7ze)
 # Installation
 * Below you can find instructions on installation for Borderlands 2. The same can be done for Borderlands TPS. 
 * If you have questions they can be asked in the SuperHot Channel Here. https://discord.gg/QZfz7ze
